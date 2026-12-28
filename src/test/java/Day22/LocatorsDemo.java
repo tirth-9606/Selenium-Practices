@@ -25,6 +25,8 @@ public class LocatorsDemo {
 		
 		driver.findElement(By.partialLinkText("Moni")).click();
 		
+		// we can use By.name locator same like By.id
+		
 		//driver.close();
 		//driver.quit();
 
